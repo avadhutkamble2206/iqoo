@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iQOO — Dare To Leap</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">iQ<span>OO</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="pages/phones.html">Phones</a></li>
+        <li><a href="pages/compare.html">Compare</a></li>
+        <li><a href="pages/cart.html" class="cart-link">Cart <span class="cart-badge" id="cartBadge">0</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-lines"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">New Launch 2025</p>
+      <h1 class="hero-title">iQOO <span>13 Pro</span></h1>
+      <p class="hero-sub">Snapdragon 8 Elite · 200W Flash Charge · 50MP Zeiss Optics</p>
+      <div class="hero-price">Starting ₹54,999</div>
+      <div class="hero-actions">
+        <a href="pages/phones.html" class="btn btn-primary">Buy Now</a>
+        <a href="pages/phones.html" class="btn btn-ghost">Explore All</a>
+      </div>
+    </div>
+    <div class="hero-phone">
+      <div class="phone-mockup">
+        <div class="phone-screen">
+          <div class="phone-notch"></div>
+          <div class="phone-display">
+            <div class="display-glow"></div>
+            <p class="display-text">iQOO 13 Pro</p>
+            <p class="display-sub">Ultimate Performance</p>
+          </div>
+        </div>
+        <div class="phone-camera-island"></div>
+      </div>
+      <div class="phone-glow-ring"></div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat"><span class="stat-num">200W</span><span class="stat-label">Flash Charge</span></div>
+    <div class="stat"><span class="stat-num">6000</span><span class="stat-label">mAh Battery</span></div>
+    <div class="stat"><span class="stat-num">144Hz</span><span class="stat-label">AMOLED Display</span></div>
+    <div class="stat"><span class="stat-num">50MP</span><span class="stat-label">Zeiss Camera</span></div>
+  </div>
+
+  <!-- FEATURED PHONES -->
+  <section class="section featured">
+    <div class="section-header">
+      <h2>Featured <span>Phones</span></h2>
+      <a href="pages/phones.html" class="view-all">View All →</a>
+    </div>
+    <div class="phones-grid" id="featuredGrid"></div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section categories">
+    <h2>Shop By <span>Series</span></h2>
+    <div class="cat-grid">
+      <div class="cat-card cat-pro" onclick="window.location='pages/phones.html?series=pro'">
+        <div class="cat-label">Pro Series</div>
+        <div class="cat-desc">Ultimate flagship performance</div>
+        <div class="cat-arrow">→</div>
+      </div>
+      <div class="cat-card cat-neo" onclick="window.location='pages/phones.html?series=neo'">
+        <div class="cat-label">Neo Series</div>
+        <div class="cat-desc">Power meets affordability</div>
+        <div class="cat-arrow">→</div>
+      </div>
+      <div class="cat-card cat-z" onclick="window.location='pages/phones.html?series=z'">
+        <div class="cat-label">Z Series</div>
+        <div class="cat-desc">Budget-friendly champions</div>
+        <div class="cat-arrow">→</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY IQOO -->
+  <section class="section why">
+    <h2>Why <span>iQOO?</span></h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">⚡</div>
+        <h3>200W Flash Charge</h3>
+        <p>Full charge in just 10 minutes. Never run out of power again.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🎮</div>
+        <h3>Gaming Beast</h3>
+        <p>Dedicated gaming chip with Monster Touch controls for elite gaming.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📸</div>
+        <h3>Zeiss Optics</h3>
+        <p>Co-engineered with Zeiss for professional-grade photography.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🛡️</div>
+        <h3>2 Year Warranty</h3>
+        <p>Complete peace of mind with pan-India service centers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER -->
+  <section class="promo-banner">
+    <div class="promo-content">
+      <p class="promo-tag">Limited Time Offer</p>
+      <h2>Get ₹5,000 Off</h2>
+      <p>On all iQOO Pro models with HDFC & SBI cards</p>
+      <a href="pages/phones.html" class="btn btn-primary">Shop Now</a>
+    </div>
+    <div class="promo-decoration"></div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">iQ<span>OO</span></div>
+        <p>Dare To Leap. India's fastest growing smartphone brand.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Products</h4>
+        <a href="pages/phones.html">All Phones</a>
+        <a href="pages/phones.html?series=pro">Pro Series</a>
+        <a href="pages/phones.html?series=neo">Neo Series</a>
+        <a href="pages/phones.html?series=z">Z Series</a>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <a href="#">Service Centers</a>
+        <a href="#">Warranty</a>
+        <a href="#">FAQ</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 iQOO India. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
